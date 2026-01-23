@@ -17,14 +17,17 @@
 </p>
 
 <h4 align="center">About Me</h4>
-<p align="center">Frontend developer passionate about creating dynamic web experiences and growing through hands-on projects. Always learning, always improving — constantly evolving.</p>
+<p align="center">Frontend Developer Junior in training, focused on building dynamic web experiences with HTML, CSS, and JavaScript.
 
- 💡**Currently learning**...
+I learn by creating hands-on projects, documenting my work, and continuously improving my frontend skills.
+.</p>
 
- - JavaScript
- - Frontend Development
+💡 Currently learning:
+- JavaScript (DOM manipulation and logic)
+- Frontend development fundamentals
+- Exploring Node.js basics
 
- ✨ Check out my latest projects and frontend development journey. Thanks for stopping by!
+✨ Check out my pinned projects to see my learning journey. Always learning, always improving.
 
 
 
