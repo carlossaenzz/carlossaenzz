@@ -73,7 +73,7 @@
 </p>
 
 <p>
-  <a href="https://carlossaenzz.github.io/Gestor-de-Inventarios/login.html">Live Demo</a>
+  <a href="https://carlossaenzz.github.io/Gestor-de-Inventarios/index.html">Live Demo</a>
   |
   <a href="https://github.com/carlossaenzz/Gestor-de-Inventarios">Repository</a>
 </p>
